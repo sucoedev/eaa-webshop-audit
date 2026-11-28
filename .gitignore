@@ -1,3 +1,9 @@
+# Screenshots and raw axe output (not published, see README)
+results/**/*.png
+results/**/*.jpg
+results/**/axe*.json
+results/**/review.html
+
 # Logs
 logs
 *.log

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "run_id": "run-2026-11-28T11-24-11Z",
+  "shop_id": "29",
+  "shop_name": "costesfashion.com",
+  "page_type": "product",
+  "requested_url": "https://www.costesfashion.com/nl-nl/shop/special-offers/lange-nylon-puffer-capuchon/368791-ZWART.html",
+  "navigation_started_at": "2026-11-28T11:49:05.612Z",
+  "http_status": 200,
+  "redirect_chain": [
+    "https://www.costesfashion.com/nl-nl/shop/special-offers/lange-nylon-puffer-capuchon/368791-ZWART.html"
+  ],
+  "state": "banner_closed",
+  "status": "scanned",
+  "exclusion_reason": null,
+  "exclusion_detail": null,
+  "final_url": "https://www.costesfashion.com/nl-nl/shop/special-offers/lange-nylon-puffer-capuchon/368791-ZWART.html",
+  "scan_started_at": "2026-11-28T11:49:31.118Z",
+  "warnings": [],
+  "load": {
+    "load_event_reached": true,
+    "network_idle_reached": true
+  },
+  "scroll": {
+    "steps": 15,
+    "reached_bottom": true,
+    "hit_step_limit": false,
+    "scroll_locked": false,
+    "document_height_before": 13719,
+    "document_height_after": 13719
+  },
+  "page_stats": {
+    "title": "Lange gewatteerde jas zwart (ZWART) | Costes",
+    "html_lang": "nl-NL",
+    "element_count": 1924,
+    "body_text_length": 1063,
+    "document_height": 13719,
+    "frame_count": 15
+  },
+  "screenshot": "screenshot.png",
+  "axe": {
+    "wcag21aa": {
+      "status": "ok",
+      "file": "axe-wcag21aa.json",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa"
+      ],
+      "axe_core_version": "4.14.1",
+      "counts": {
+        "violations": 1,
+        "incomplete": 2,
+        "passes": 27,
+        "inapplicable": 35
+      }
+    },
+    "wcag22aa": {
+      "status": "ok",
+      "file": "axe-wcag22aa.json",
+      "tags": [
+        "wcag22aa"
+      ],
+      "axe_core_version": "4.14.1",
+      "counts": {
+        "violations": 1,
+        "incomplete": 0,
+        "passes": 1,
+        "inapplicable": 0
+      }
+    }
+  },
+  "banner": {
+    "csv_selector": null,
+    "detected_before_open_scan": true,
+    "present_at_open_scan": true,
+    "wait_ms": 209,
+    "detection": {
+      "method": "text",
+      "kind": "accept",
+      "button_text": "ALLES TOESTAAN",
+      "pattern": "/^(ja )?((alles|alle|alle cookies|cookies) )?(accepteren|toestaan|aanvaarden)( (en )?(doorgaan|sluiten|verder|verdergaan))?$/",
+      "cookie_context": "ancestor_attribute",
+      "element": "button",
+      "in_iframe": false,
+      "frame_url": "https://www.costesfashion.com/nl-nl/shop/special-offers/lange-nylon-puffer-capuchon/368791-ZWART.html"
+    },
+    "outcome": "closed",
+    "clicked": {
+      "method": "text",
+      "kind": "accept",
+      "button_text": "ALLES TOESTAAN",
+      "pattern": "/^(ja )?((alles|alle|alle cookies|cookies) )?(accepteren|toestaan|aanvaarden)( (en )?(doorgaan|sluiten|verder|verdergaan))?$/",
+      "cookie_context": "ancestor_attribute",
+      "element": "button",
+      "in_iframe": false,
+      "frame_url": "https://www.costesfashion.com/nl-nl/shop/special-offers/lange-nylon-puffer-capuchon/368791-ZWART.html",
+      "click_mode": "normal"
+    },
+    "still_detected_after_close": false,
+    "notes": []
+  },
+  "environment": {
+    "axe_core_version": "4.14.1",
+    "axe_core_playwright_version": "4.14.0",
+    "playwright_version": "1.65.1",
+    "browser_name": "chromium",
+    "browser_version": "159.0.8154.6",
+    "headless": true,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36 EAA-Accessibility-Audit/1.0 (academic research, Radboud University; contact: suzanne.coenen@ru.nl)",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "device_scale_factor": 1,
+    "locale": "nl-NL",
+    "timezone_id": "Europe/Amsterdam",
+    "node_version": "v22.22.1",
+    "os": "Linux 7.0.0-44-generic x64"
+  }
+}

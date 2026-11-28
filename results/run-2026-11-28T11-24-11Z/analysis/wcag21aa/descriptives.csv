@@ -1,0 +1,6 @@
+ruleset,scope,page_states_scanned,page_states_with_violation,pct_page_states_with_violation,violated_sc_mean,violated_sc_median,violated_sc_min,violated_sc_max,violated_rules_mean,violated_rules_median,violated_rules_min,violated_rules_max,violation_nodes_mean,violation_nodes_median,violation_nodes_min,violation_nodes_max
+wcag21aa,all scanned page-states,196,188,95.9,3.27,3,0,7,3.51,3,0,9,21.03,14.5,0,94
+wcag21aa,"homepage, banner_open",49,46,93.9,3.16,3,0,7,3.24,3,0,8,21.41,14,0,92
+wcag21aa,"homepage, banner_closed",48,46,95.8,3.29,3,0,7,3.40,3,0,8,25.19,18,0,94
+wcag21aa,"product, banner_open",50,48,96.0,3.28,3,0,7,3.60,4,0,9,18.14,13,0,68
+wcag21aa,"product, banner_closed",49,48,98.0,3.35,3,0,7,3.78,4,0,9,19.53,14,0,67

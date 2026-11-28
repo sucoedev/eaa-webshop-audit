@@ -1,0 +1,2 @@
+rule_id,help,success_criteria,page_states,sites,nodes
+target-size,"All touch targets must be 24px large, or leave sufficient space",2.5.8,5,3,31

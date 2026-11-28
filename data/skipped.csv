@@ -1,0 +1,18 @@
+﻿origin,reason,reason_detail
+https://www.autodoc.nl,bot_protection,cloudflare_cf_mitigated_header: cf-mitigated: challenge
+https://www.coolblue.nl,http_error,HTTP 403
+https://www.home24.nl,http_error,HTTP 403
+https://www.asos.com/nl/,bot_protection,"title_pattern: title ""Access Denied"" matches /^access denied/i"
+https://www.hornbach.nl,bot_protection,"short_page_block_text: page has only 83 characters of text and contains ""CAPTCHA"""
+https://www.bazaarofmagic.eu,http_error,HTTP 429
+https://www.ah.nl,bot_protection,"title_pattern: title ""Access Denied"" matches /^access denied/i"
+https://www.lasourisscooters.nl,bot_protection,cloudflare_cf_mitigated_header: cf-mitigated: challenge
+https://www.notino.nl,bot_protection,cloudflare_cf_mitigated_header: cf-mitigated: challenge
+https://www.kaufland.nl,http_error,HTTP 403
+https://www2.hm.com,bot_protection,"title_pattern: title ""Access Denied"" matches /^access denied/i"
+https://www.ullapopken.nl,bot_protection,"title_pattern: title ""Access Denied"" matches /^access denied/i"
+https://www.lobbes.nl,bot_protection,"title_pattern: title ""Attention Required! | Cloudflare"" matches /attention required/i"
+https://www.peek-cloppenburg.nl,bot_protection,cloudflare_cf_mitigated_header: cf-mitigated: challenge
+https://www.zalando.nl,http_error,HTTP 403
+https://www.adidas.nl,http_error,HTTP 403
+https://www.plein.nl,bot_protection,cloudflare_cf_mitigated_header: cf-mitigated: challenge

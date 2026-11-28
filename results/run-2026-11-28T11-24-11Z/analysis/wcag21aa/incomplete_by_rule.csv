@@ -1,0 +1,13 @@
+rule_id,help,success_criteria,page_states,sites,nodes
+aria-hidden-focus,ARIA hidden element must not be focusable or contain focusable elements,4.1.2,16,9,180
+aria-prohibited-attr,Elements must only use permitted ARIA attributes,4.1.2,63,23,512
+aria-required-children,Certain ARIA roles must contain particular children,1.3.1,2,1,2
+aria-valid-attr-value,ARIA attributes must conform to valid values,4.1.2,51,16,151
+color-contrast,Elements must meet minimum color contrast ratio thresholds,1.4.3,184,50,6250
+duplicate-id-aria,IDs used in ARIA and labels must be unique,4.1.2,48,15,306
+frame-title-unique,Frames must have a unique title attribute,4.1.2,6,2,16
+label-content-name-mismatch,Elements must have their visible text as part of their accessible name,2.5.3,17,8,35
+link-in-text-block,Links must be distinguishable without relying on color,1.4.1,20,7,30
+no-autoplay-audio,<video> or <audio> elements must not play automatically,1.4.2,2,1,4
+th-has-data-cells,Table headers in a data table must refer to data cells,1.3.1,4,1,8
+video-caption,<video> elements must have captions,1.2.2,23,9,45

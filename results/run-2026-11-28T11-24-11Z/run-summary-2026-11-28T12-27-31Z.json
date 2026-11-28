@@ -1,0 +1,163 @@
+{
+  "run_id": "run-2026-11-28T12-27-31Z",
+  "started_at": "2026-11-28T12:27:31.763Z",
+  "finished_at": "2026-11-28T12:28:20.675Z",
+  "input_file": "/home/suzanne/Documents/Projects/GitHub/eaa-webshop-audit/data/sites.csv",
+  "input_sha256": "83f69b9663e9eda224bb31c7479cab9332415a134956ad3d98fd720594f4ca00",
+  "shops_in_input": 50,
+  "shops_in_this_run": 1,
+  "only_ids": [
+    "4"
+  ],
+  "environment": {
+    "axe_core_version": "4.14.1",
+    "axe_core_playwright_version": "4.14.0",
+    "playwright_version": "1.65.1",
+    "browser_name": "chromium",
+    "browser_version": "159.0.8154.6",
+    "headless": true,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36 EAA-Accessibility-Audit/1.0 (academic research, Radboud University; contact: suzanne.coenen@ru.nl)",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "device_scale_factor": 1,
+    "locale": "nl-NL",
+    "timezone_id": "Europe/Amsterdam",
+    "node_version": "v22.22.1",
+    "os": "Linux 7.0.0-44-generic x64"
+  },
+  "config": {
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "deviceScaleFactor": 1,
+    "locale": "nl-NL",
+    "timezoneId": "Europe/Amsterdam",
+    "userAgentSuffix": "EAA-Accessibility-Audit/1.0 (academic research, Radboud University; contact: {contact})",
+    "delayBetweenPageLoadsMs": 15000,
+    "navigationTimeoutMs": 45000,
+    "loadEventTimeoutMs": 15000,
+    "networkIdleTimeoutMs": 10000,
+    "settleDelayMs": 2000,
+    "postScrollSettleMs": 1000,
+    "scroll": {
+      "viewportFraction": 0.8,
+      "stepPauseMs": 250,
+      "maxSteps": 40
+    },
+    "bannerWaitMs": 8000,
+    "bannerPollIntervalMs": 500,
+    "bannerCloseTimeoutMs": 5000,
+    "rulesets": {
+      "wcag21aa": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa"
+      ],
+      "wcag22aa": [
+        "wcag22aa"
+      ]
+    },
+    "axeTimeoutMs": 120000,
+    "minBodyTextLength": 100,
+    "fullPageScreenshot": false
+  },
+  "counts": {
+    "page_states_scanned": 4,
+    "page_states_excluded": 0,
+    "exclusion_reasons": {}
+  },
+  "page_states": [
+    {
+      "shop_id": "4",
+      "shop_name": "gigameubel.nl",
+      "page_type": "homepage",
+      "state": "banner_open",
+      "status": "scanned",
+      "exclusion_reason": null,
+      "exclusion_detail": null,
+      "requested_url": "https://www.gigameubel.nl",
+      "final_url": "https://www.gigameubel.nl/",
+      "http_status": 200,
+      "scan_started_at": "2026-11-28T12:27:36.966Z",
+      "banner_outcome": "declared_absent",
+      "banner_method": null,
+      "banner_button": null,
+      "warnings": [],
+      "violated_rules": {
+        "wcag21aa": 3,
+        "wcag22aa": 1
+      },
+      "meta_file": "pages/4_gigameubelnl/homepage/banner_open/meta.json"
+    },
+    {
+      "shop_id": "4",
+      "shop_name": "gigameubel.nl",
+      "page_type": "homepage",
+      "state": "banner_closed",
+      "status": "scanned",
+      "exclusion_reason": null,
+      "exclusion_detail": null,
+      "requested_url": "https://www.gigameubel.nl",
+      "final_url": "https://www.gigameubel.nl/",
+      "http_status": 200,
+      "scan_started_at": "2026-11-28T12:27:44.760Z",
+      "banner_outcome": "declared_absent",
+      "banner_method": null,
+      "banner_button": null,
+      "warnings": [],
+      "violated_rules": {
+        "wcag21aa": 3,
+        "wcag22aa": 1
+      },
+      "meta_file": "pages/4_gigameubelnl/homepage/banner_closed/meta.json"
+    },
+    {
+      "shop_id": "4",
+      "shop_name": "gigameubel.nl",
+      "page_type": "product",
+      "state": "banner_open",
+      "status": "scanned",
+      "exclusion_reason": null,
+      "exclusion_detail": null,
+      "requested_url": "https://www.gigameubel.nl/slaapbank-chatto-2-zits-patchwork",
+      "final_url": "https://www.gigameubel.nl/slaapbank-chatto-2-zits-patchwork",
+      "http_status": 200,
+      "scan_started_at": "2026-11-28T12:28:11.431Z",
+      "banner_outcome": "declared_absent",
+      "banner_method": null,
+      "banner_button": null,
+      "warnings": [],
+      "violated_rules": {
+        "wcag21aa": 2,
+        "wcag22aa": 1
+      },
+      "meta_file": "pages/4_gigameubelnl/product/banner_open/meta.json"
+    },
+    {
+      "shop_id": "4",
+      "shop_name": "gigameubel.nl",
+      "page_type": "product",
+      "state": "banner_closed",
+      "status": "scanned",
+      "exclusion_reason": null,
+      "exclusion_detail": null,
+      "requested_url": "https://www.gigameubel.nl/slaapbank-chatto-2-zits-patchwork",
+      "final_url": "https://www.gigameubel.nl/slaapbank-chatto-2-zits-patchwork",
+      "http_status": 200,
+      "scan_started_at": "2026-11-28T12:28:18.363Z",
+      "banner_outcome": "declared_absent",
+      "banner_method": null,
+      "banner_button": null,
+      "warnings": [],
+      "violated_rules": {
+        "wcag21aa": 2,
+        "wcag22aa": 1
+      },
+      "meta_file": "pages/4_gigameubelnl/product/banner_closed/meta.json"
+    }
+  ]
+}

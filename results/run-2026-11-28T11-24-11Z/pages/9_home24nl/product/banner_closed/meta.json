@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "run_id": "run-2026-11-28T11-24-11Z",
+  "shop_id": "9",
+  "shop_name": "home24.nl",
+  "page_type": "product",
+  "requested_url": "https://www.home24.nl/product/hoekbank-hudson-3-zits-met-chaise-longue-geweven-stof-saia-beige-breedte-251-cm-chaise-longue-vooraanzicht-rechts",
+  "navigation_started_at": "2026-11-28T11:32:26.295Z",
+  "http_status": 403,
+  "redirect_chain": [
+    "https://www.home24.nl/product/hoekbank-hudson-3-zits-met-chaise-longue-geweven-stof-saia-beige-breedte-251-cm-chaise-longue-vooraanzicht-rechts"
+  ],
+  "state": "banner_closed",
+  "status": "excluded",
+  "exclusion_reason": "http_error",
+  "exclusion_detail": "HTTP 403",
+  "final_url": "https://www.home24.nl/product/hoekbank-hudson-3-zits-met-chaise-longue-geweven-stof-saia-beige-breedte-251-cm-chaise-longue-vooraanzicht-rechts",
+  "scan_started_at": null,
+  "warnings": [],
+  "load": null,
+  "scroll": null,
+  "page_stats": null,
+  "screenshot": null,
+  "axe": {},
+  "banner": {
+    "csv_selector": null,
+    "detected_before_open_scan": null,
+    "present_at_open_scan": null,
+    "wait_ms": null,
+    "detection": null,
+    "outcome": "not_attempted",
+    "clicked": null,
+    "still_detected_after_close": null,
+    "notes": []
+  },
+  "environment": {
+    "axe_core_version": "4.14.1",
+    "axe_core_playwright_version": "4.14.0",
+    "playwright_version": "1.65.1",
+    "browser_name": "chromium",
+    "browser_version": "159.0.8154.6",
+    "headless": true,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36 EAA-Accessibility-Audit/1.0 (academic research, Radboud University; contact: suzanne.coenen@ru.nl)",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "device_scale_factor": 1,
+    "locale": "nl-NL",
+    "timezone_id": "Europe/Amsterdam",
+    "node_version": "v22.22.1",
+    "os": "Linux 7.0.0-44-generic x64"
+  }
+}

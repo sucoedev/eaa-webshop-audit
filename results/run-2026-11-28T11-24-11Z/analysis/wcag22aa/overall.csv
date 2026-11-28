@@ -1,0 +1,11 @@
+ruleset,scope,sites_in_results,sites_scanned,sites_with_violation,pct_sites_with_violation
+wcag22aa,"any page, any banner state",67,50,21,42.0
+wcag22aa,"homepage, banner_open",67,49,18,36.7
+wcag22aa,"homepage, banner_closed",67,48,20,41.7
+wcag22aa,"product, banner_open",67,50,14,28.0
+wcag22aa,"product, banner_closed",67,49,17,34.7
+wcag22aa,"homepage, any banner state",67,49,20,40.8
+wcag22aa,"product, any banner state",67,50,17,34.0
+wcag22aa,"any page, banner_open",67,50,18,36.0
+wcag22aa,"any page, banner_closed",67,49,21,42.9
+wcag22aa,"complete cases only (all four page-states scanned), any page-state",67,48,21,43.8

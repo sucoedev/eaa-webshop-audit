@@ -1,0 +1,2 @@
+rule_id,description,success_criteria,tags,page_states_violations,page_states_incomplete,page_states_passes,page_states_inapplicable,help_url
+target-size,Ensure touch targets have sufficient size and space,2.5.8,cat.sensory-and-visual-cues wcag22aa wcag258 EN-301-549v4 EN-9.2.5.8,69,5,196,0,https://dequeuniversity.com/rules/axe/4.14/target-size?application=playwright

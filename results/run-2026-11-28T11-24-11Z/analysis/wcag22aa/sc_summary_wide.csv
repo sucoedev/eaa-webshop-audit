@@ -1,0 +1,2 @@
+success_criterion,name,level,wcag_version,axe_rules_testing_it,violated_by_rules,homepage_banner_open_sites,homepage_banner_open_pct,homepage_banner_closed_sites,homepage_banner_closed_pct,product_banner_open_sites,product_banner_open_pct,product_banner_closed_sites,product_banner_closed_pct,any_page_state_sites,any_page_state_pct,violation_nodes_total
+2.5.8,Target Size (Minimum),AA,2.2,target-size,target-size,18,36.7,20,41.7,14,28.0,17,34.7,21,42.0,682

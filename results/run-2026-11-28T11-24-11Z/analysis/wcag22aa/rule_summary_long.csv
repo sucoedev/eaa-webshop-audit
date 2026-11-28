@@ -1,0 +1,5 @@
+rule_id,help,impact,success_criteria,page_type,state,sites_scanned,sites_violating,pct_sites_violating,violation_nodes
+target-size,"All touch targets must be 24px large, or leave sufficient space",serious,2.5.8,homepage,banner_open,49,18,36.7,216
+target-size,"All touch targets must be 24px large, or leave sufficient space",serious,2.5.8,homepage,banner_closed,48,20,41.7,223
+target-size,"All touch targets must be 24px large, or leave sufficient space",serious,2.5.8,product,banner_open,50,14,28.0,118
+target-size,"All touch targets must be 24px large, or leave sufficient space",serious,2.5.8,product,banner_closed,49,17,34.7,125

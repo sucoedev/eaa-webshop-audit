@@ -1,0 +1,15 @@
+id,shop_name,homepage_url,product_url,cookie_close_selector
+1,OneTrust reject,http://127.0.0.1:8787/onetrust/,http://127.0.0.1:8787/onetrust/product,
+2,Text accept only,http://127.0.0.1:8787/text-accept/,http://127.0.0.1:8787/text-accept/product,
+3,Shadow DOM reject,http://127.0.0.1:8787/shadow/,http://127.0.0.1:8787/shadow/product,
+4,Iframe banner,http://127.0.0.1:8787/iframe/,http://127.0.0.1:8787/iframe/product,
+5,Reload on reject,http://127.0.0.1:8787/reload/,http://127.0.0.1:8787/reload/product,
+6,Custom selector,http://127.0.0.1:8787/custom/,http://127.0.0.1:8787/custom/product,.cookiebar .close-x
+7,Stuck banner,http://127.0.0.1:8787/stuck/,http://127.0.0.1:8787/stuck/product,
+8,No banner,http://127.0.0.1:8787/nobanner/,http://127.0.0.1:8787/nobanner/product,
+9,No banner declared,http://127.0.0.1:8787/declared/,http://127.0.0.1:8787/declared/product,none
+10,Bot challenge,http://127.0.0.1:8787/challenge/,http://127.0.0.1:8787/challenge/product,
+11,Product 404,http://127.0.0.1:8787/onetrust/,http://127.0.0.1:8787/notfound/product,
+12,Empty page,http://127.0.0.1:8787/empty/,http://127.0.0.1:8787/empty/product,
+13,Cross-domain redirect,http://127.0.0.1:8787/redirect/,http://127.0.0.1:8787/redirect/product,
+14,Timeout,http://127.0.0.1:8787/slow/,http://127.0.0.1:8787/slow/product,

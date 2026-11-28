@@ -1,0 +1,21 @@
+{
+  "name": "eaa-webshop-audit",
+  "version": "1.0.0",
+  "description": "Automated WCAG 2.1 A/AA audit of Dutch webshops (homepage + product page, cookie banner open/closed) with Playwright and axe-core, plus analysis scripts.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sample": "node scripts/make-sample.js",
+    "scan": "node src/scan.js",
+    "analyze": "node src/analyze.js",
+    "test": "node --test test/unit.test.js",
+    "fixtures": "node test/fixture-server.js"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.11.3",
+    "playwright": "^1.63.0"
+  }
+}

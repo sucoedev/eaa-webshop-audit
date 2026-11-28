@@ -1,0 +1,113 @@
+rule_id,help,impact,success_criteria,page_type,state,sites_scanned,sites_violating,pct_sites_violating,violation_nodes
+aria-allowed-attr,Elements must only use supported ARIA attributes,critical,4.1.2,homepage,banner_open,49,7,14.3,15
+aria-allowed-attr,Elements must only use supported ARIA attributes,critical,4.1.2,homepage,banner_closed,48,7,14.6,15
+aria-allowed-attr,Elements must only use supported ARIA attributes,critical,4.1.2,product,banner_open,50,9,18.0,24
+aria-allowed-attr,Elements must only use supported ARIA attributes,critical,4.1.2,product,banner_closed,49,9,18.4,24
+aria-command-name,ARIA commands must have an accessible name,serious,4.1.2,homepage,banner_open,49,2,4.1,7
+aria-command-name,ARIA commands must have an accessible name,serious,4.1.2,homepage,banner_closed,48,2,4.2,7
+aria-command-name,ARIA commands must have an accessible name,serious,4.1.2,product,banner_open,50,1,2.0,1
+aria-command-name,ARIA commands must have an accessible name,serious,4.1.2,product,banner_closed,49,1,2.0,1
+aria-hidden-focus,ARIA hidden element must not be focusable or contain focusable elements,serious,4.1.2,homepage,banner_open,49,3,6.1,91
+aria-hidden-focus,ARIA hidden element must not be focusable or contain focusable elements,serious,4.1.2,homepage,banner_closed,48,8,16.7,84
+aria-hidden-focus,ARIA hidden element must not be focusable or contain focusable elements,serious,4.1.2,product,banner_open,50,1,2.0,1
+aria-hidden-focus,ARIA hidden element must not be focusable or contain focusable elements,serious,4.1.2,product,banner_closed,49,6,12.2,12
+aria-input-field-name,ARIA input fields must have an accessible name,serious,4.1.2,homepage,banner_open,49,1,2.0,2
+aria-input-field-name,ARIA input fields must have an accessible name,serious,4.1.2,homepage,banner_closed,48,1,2.1,2
+aria-input-field-name,ARIA input fields must have an accessible name,serious,4.1.2,product,banner_open,50,2,4.0,4
+aria-input-field-name,ARIA input fields must have an accessible name,serious,4.1.2,product,banner_closed,49,2,4.1,4
+aria-prohibited-attr,Elements must only use permitted ARIA attributes,serious,4.1.2,homepage,banner_open,49,3,6.1,5
+aria-prohibited-attr,Elements must only use permitted ARIA attributes,serious,4.1.2,homepage,banner_closed,48,2,4.2,4
+aria-prohibited-attr,Elements must only use permitted ARIA attributes,serious,4.1.2,product,banner_open,50,5,10.0,14
+aria-prohibited-attr,Elements must only use permitted ARIA attributes,serious,4.1.2,product,banner_closed,49,5,10.2,14
+aria-required-attr,Required ARIA attributes must be provided,critical,4.1.2,homepage,banner_open,49,1,2.0,1
+aria-required-attr,Required ARIA attributes must be provided,critical,4.1.2,homepage,banner_closed,48,1,2.1,1
+aria-required-attr,Required ARIA attributes must be provided,critical,4.1.2,product,banner_open,50,1,2.0,1
+aria-required-attr,Required ARIA attributes must be provided,critical,4.1.2,product,banner_closed,49,1,2.0,1
+aria-required-children,Certain ARIA roles must contain particular children,critical,1.3.1,homepage,banner_open,49,8,16.3,9
+aria-required-children,Certain ARIA roles must contain particular children,critical,1.3.1,homepage,banner_closed,48,8,16.7,9
+aria-required-children,Certain ARIA roles must contain particular children,critical,1.3.1,product,banner_open,50,7,14.0,15
+aria-required-children,Certain ARIA roles must contain particular children,critical,1.3.1,product,banner_closed,49,7,14.3,15
+aria-required-parent,Certain ARIA roles must be contained by particular parents,critical,1.3.1,homepage,banner_open,49,2,4.1,11
+aria-required-parent,Certain ARIA roles must be contained by particular parents,critical,1.3.1,homepage,banner_closed,48,3,6.3,19
+aria-required-parent,Certain ARIA roles must be contained by particular parents,critical,1.3.1,product,banner_open,50,3,6.0,12
+aria-required-parent,Certain ARIA roles must be contained by particular parents,critical,1.3.1,product,banner_closed,49,4,8.2,21
+aria-valid-attr,ARIA attributes must conform to valid names,critical,4.1.2,homepage,banner_open,49,0,0.0,0
+aria-valid-attr,ARIA attributes must conform to valid names,critical,4.1.2,homepage,banner_closed,48,0,0.0,0
+aria-valid-attr,ARIA attributes must conform to valid names,critical,4.1.2,product,banner_open,50,1,2.0,1
+aria-valid-attr,ARIA attributes must conform to valid names,critical,4.1.2,product,banner_closed,49,1,2.0,1
+aria-valid-attr-value,ARIA attributes must conform to valid values,critical,4.1.2,homepage,banner_open,49,2,4.1,2
+aria-valid-attr-value,ARIA attributes must conform to valid values,critical,4.1.2,homepage,banner_closed,48,2,4.2,2
+aria-valid-attr-value,ARIA attributes must conform to valid values,critical,4.1.2,product,banner_open,50,2,4.0,2
+aria-valid-attr-value,ARIA attributes must conform to valid values,critical,4.1.2,product,banner_closed,49,2,4.1,2
+autocomplete-valid,autocomplete attribute must be used correctly,serious,1.3.5,homepage,banner_open,49,2,4.1,2
+autocomplete-valid,autocomplete attribute must be used correctly,serious,1.3.5,homepage,banner_closed,48,2,4.2,2
+autocomplete-valid,autocomplete attribute must be used correctly,serious,1.3.5,product,banner_open,50,2,4.0,2
+autocomplete-valid,autocomplete attribute must be used correctly,serious,1.3.5,product,banner_closed,49,2,4.1,2
+button-name,Buttons must have discernible text,critical,4.1.2,homepage,banner_open,49,9,18.4,38
+button-name,Buttons must have discernible text,critical,4.1.2,homepage,banner_closed,48,7,14.6,35
+button-name,Buttons must have discernible text,critical,4.1.2,product,banner_open,50,10,20.0,51
+button-name,Buttons must have discernible text,critical,4.1.2,product,banner_closed,49,10,20.4,57
+color-contrast,Elements must meet minimum color contrast ratio thresholds,serious,1.4.3,homepage,banner_open,49,32,65.3,293
+color-contrast,Elements must meet minimum color contrast ratio thresholds,serious,1.4.3,homepage,banner_closed,48,30,62.5,424
+color-contrast,Elements must meet minimum color contrast ratio thresholds,serious,1.4.3,product,banner_open,50,33,66.0,389
+color-contrast,Elements must meet minimum color contrast ratio thresholds,serious,1.4.3,product,banner_closed,49,32,65.3,399
+definition-list,"<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",serious,1.3.1,homepage,banner_open,49,1,2.0,6
+definition-list,"<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",serious,1.3.1,homepage,banner_closed,48,1,2.1,6
+definition-list,"<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",serious,1.3.1,product,banner_open,50,2,4.0,7
+definition-list,"<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",serious,1.3.1,product,banner_closed,49,2,4.1,7
+frame-title,Frames must have an accessible name,serious,4.1.2,homepage,banner_open,49,0,0.0,0
+frame-title,Frames must have an accessible name,serious,4.1.2,homepage,banner_closed,48,1,2.1,1
+frame-title,Frames must have an accessible name,serious,4.1.2,product,banner_open,50,1,2.0,1
+frame-title,Frames must have an accessible name,serious,4.1.2,product,banner_closed,49,2,4.1,2
+html-lang-valid,<html> element must have a valid value for the lang attribute,serious,3.1.1,homepage,banner_open,49,1,2.0,1
+html-lang-valid,<html> element must have a valid value for the lang attribute,serious,3.1.1,homepage,banner_closed,48,1,2.1,1
+html-lang-valid,<html> element must have a valid value for the lang attribute,serious,3.1.1,product,banner_open,50,1,2.0,1
+html-lang-valid,<html> element must have a valid value for the lang attribute,serious,3.1.1,product,banner_closed,49,1,2.0,1
+image-alt,Images must have alternative text,critical,1.1.1,homepage,banner_open,49,10,20.4,85
+image-alt,Images must have alternative text,critical,1.1.1,homepage,banner_closed,48,11,22.9,95
+image-alt,Images must have alternative text,critical,1.1.1,product,banner_open,50,12,24.0,61
+image-alt,Images must have alternative text,critical,1.1.1,product,banner_closed,49,12,24.5,61
+label,Form elements must have labels,critical,4.1.2,homepage,banner_open,49,1,2.0,1
+label,Form elements must have labels,critical,4.1.2,homepage,banner_closed,48,1,2.1,1
+label,Form elements must have labels,critical,4.1.2,product,banner_open,50,5,10.0,11
+label,Form elements must have labels,critical,4.1.2,product,banner_closed,49,5,10.2,11
+label-content-name-mismatch,Elements must have their visible text as part of their accessible name,serious,2.5.3,homepage,banner_open,49,21,42.9,79
+label-content-name-mismatch,Elements must have their visible text as part of their accessible name,serious,2.5.3,homepage,banner_closed,48,23,47.9,95
+label-content-name-mismatch,Elements must have their visible text as part of their accessible name,serious,2.5.3,product,banner_open,50,24,48.0,113
+label-content-name-mismatch,Elements must have their visible text as part of their accessible name,serious,2.5.3,product,banner_closed,49,25,51.0,128
+link-in-text-block,Links must be distinguishable without relying on color,serious,1.4.1,homepage,banner_open,49,5,10.2,15
+link-in-text-block,Links must be distinguishable without relying on color,serious,1.4.1,homepage,banner_closed,48,6,12.5,14
+link-in-text-block,Links must be distinguishable without relying on color,serious,1.4.1,product,banner_open,50,4,8.0,4
+link-in-text-block,Links must be distinguishable without relying on color,serious,1.4.1,product,banner_closed,49,3,6.1,3
+link-name,Links must have discernible text,serious,2.4.4 4.1.2,homepage,banner_open,49,25,51.0,329
+link-name,Links must have discernible text,serious,2.4.4 4.1.2,homepage,banner_closed,48,24,50.0,336
+link-name,Links must have discernible text,serious,2.4.4 4.1.2,product,banner_open,50,22,44.0,121
+link-name,Links must have discernible text,serious,2.4.4 4.1.2,product,banner_closed,49,22,44.9,121
+list,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements",serious,1.3.1,homepage,banner_open,49,8,16.3,10
+list,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements",serious,1.3.1,homepage,banner_closed,48,8,16.7,10
+list,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements",serious,1.3.1,product,banner_open,50,11,22.0,16
+list,"<ul> and <ol> must only directly contain <li>, <script> or <template> elements",serious,1.3.1,product,banner_closed,49,11,22.4,16
+listitem,<li> elements must be contained in a <ul> or <ol>,serious,1.3.1,homepage,banner_open,49,2,4.1,10
+listitem,<li> elements must be contained in a <ul> or <ol>,serious,1.3.1,homepage,banner_closed,48,2,4.2,10
+listitem,<li> elements must be contained in a <ul> or <ol>,serious,1.3.1,product,banner_open,50,3,6.0,13
+listitem,<li> elements must be contained in a <ul> or <ol>,serious,1.3.1,product,banner_closed,49,3,6.1,13
+meta-viewport,Zooming and scaling must not be disabled,moderate,1.4.4,homepage,banner_open,49,4,8.2,4
+meta-viewport,Zooming and scaling must not be disabled,moderate,1.4.4,homepage,banner_closed,48,4,8.3,4
+meta-viewport,Zooming and scaling must not be disabled,moderate,1.4.4,product,banner_open,50,4,8.0,4
+meta-viewport,Zooming and scaling must not be disabled,moderate,1.4.4,product,banner_closed,49,4,8.2,4
+nested-interactive,Interactive controls must not be nested,serious,4.1.2,homepage,banner_open,49,2,4.1,10
+nested-interactive,Interactive controls must not be nested,serious,4.1.2,homepage,banner_closed,48,1,2.1,9
+nested-interactive,Interactive controls must not be nested,serious,4.1.2,product,banner_open,50,1,2.0,1
+nested-interactive,Interactive controls must not be nested,serious,4.1.2,product,banner_closed,49,1,2.0,1
+scrollable-region-focusable,Scrollable region must have keyboard access,serious,2.1.1 2.1.3,homepage,banner_open,49,4,8.2,5
+scrollable-region-focusable,Scrollable region must have keyboard access,serious,2.1.1 2.1.3,homepage,banner_closed,48,4,8.3,5
+scrollable-region-focusable,Scrollable region must have keyboard access,serious,2.1.1 2.1.3,product,banner_open,50,6,12.0,6
+scrollable-region-focusable,Scrollable region must have keyboard access,serious,2.1.1 2.1.3,product,banner_closed,49,5,10.2,5
+select-name,Select element must have an accessible name,critical,4.1.2,homepage,banner_open,49,1,2.0,2
+select-name,Select element must have an accessible name,critical,4.1.2,homepage,banner_closed,48,1,2.1,2
+select-name,Select element must have an accessible name,critical,4.1.2,product,banner_open,50,5,10.0,8
+select-name,Select element must have an accessible name,critical,4.1.2,product,banner_closed,49,5,10.2,8
+svg-img-alt,<svg> elements with an img or image role must have alternative text,serious,1.1.1,homepage,banner_open,49,2,4.1,16
+svg-img-alt,<svg> elements with an img or image role must have alternative text,serious,1.1.1,homepage,banner_closed,48,2,4.2,16
+svg-img-alt,<svg> elements with an img or image role must have alternative text,serious,1.1.1,product,banner_open,50,2,4.0,23
+svg-img-alt,<svg> elements with an img or image role must have alternative text,serious,1.1.1,product,banner_closed,49,2,4.1,23

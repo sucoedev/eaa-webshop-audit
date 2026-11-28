@@ -1,0 +1,4 @@
+id,shop_name,homepage_url,product_url,cookie_close_selector
+1,Example shop,https://www.example.nl/,https://www.example.nl/product/12345,
+2,Shop with its own selector,https://www.example.com/,https://www.example.com/p/abc,"#cookie-popup button.decline"
+3,Shop without cookie banner,https://www.example.org/,https://www.example.org/artikel/1,none

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "run_id": "run-2026-11-28T11-24-11Z",
+  "shop_id": "3",
+  "shop_name": "autodoc.nl",
+  "page_type": "product",
+  "requested_url": "https://www.autodoc.nl/ridex/20251115",
+  "navigation_started_at": "2026-11-28T11:27:40.453Z",
+  "http_status": 403,
+  "redirect_chain": [
+    "https://www.autodoc.nl/ridex/20251115",
+    "https://www.autodoc.nl/ridex/20251115"
+  ],
+  "state": "banner_closed",
+  "status": "excluded",
+  "exclusion_reason": "bot_protection",
+  "exclusion_detail": "cloudflare_cf_mitigated_header: cf-mitigated: challenge",
+  "final_url": "https://www.autodoc.nl/ridex/20251115",
+  "scan_started_at": null,
+  "warnings": [],
+  "load": null,
+  "scroll": null,
+  "page_stats": null,
+  "screenshot": null,
+  "axe": {},
+  "banner": {
+    "csv_selector": null,
+    "detected_before_open_scan": null,
+    "present_at_open_scan": null,
+    "wait_ms": null,
+    "detection": null,
+    "outcome": "not_attempted",
+    "clicked": null,
+    "still_detected_after_close": null,
+    "notes": []
+  },
+  "environment": {
+    "axe_core_version": "4.14.1",
+    "axe_core_playwright_version": "4.14.0",
+    "playwright_version": "1.65.1",
+    "browser_name": "chromium",
+    "browser_version": "159.0.8154.6",
+    "headless": true,
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36 EAA-Accessibility-Audit/1.0 (academic research, Radboud University; contact: suzanne.coenen@ru.nl)",
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "device_scale_factor": 1,
+    "locale": "nl-NL",
+    "timezone_id": "Europe/Amsterdam",
+    "node_version": "v22.22.1",
+    "os": "Linux 7.0.0-44-generic x64"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-11-28T13:40:12.683Z",
+  "run_folder": "/home/suzanne/Documents/Projects/GitHub/eaa-webshop-audit/results/run-2026-11-28T11-24-11Z",
+  "sites_in_results": 67,
+  "page_states_total": 268,
+  "page_states_scanned": 196,
+  "page_states_excluded": 72,
+  "exclusion_reasons": {
+    "bot_protection": 46,
+    "http_error": 22,
+    "banner_not_closed": 2,
+    "navigation_timeout": 2
+  },
+  "first_scan_at": "2026-11-28T11:24:20.297Z",
+  "last_scan_at": "2026-11-28T13:39:54.167Z",
+  "axe_core_versions": [
+    "4.14.1"
+  ],
+  "chromium_versions": [
+    "159.0.8154.6"
+  ],
+  "playwright_versions": [
+    "1.65.1"
+  ],
+  "run_ids": [
+    "run-2026-11-28T11-24-11Z",
+    "run-2026-11-28T12-27-31Z",
+    "run-2026-11-28T12-23-49Z",
+    "run-2026-11-28T12-51-40Z",
+    "run-2026-11-28T13-11-07Z",
+    "run-2026-11-28T13-33-19Z",
+    "run-2026-11-28T13-36-28Z",
+    "run-2026-11-28T13-39-05Z"
+  ],
+  "rulesets": [
+    {
+      "ruleset": "wcag21aa",
+      "rules_evaluated": 63,
+      "success_criteria_covered": 21,
+      "sites_with_any_scan": 50,
+      "headline": {
+        "scope": "any page, any banner state",
+        "sites_scanned": 50,
+        "sites_with_violation": 50,
+        "pct_sites_with_violation": "100.0",
+        "ruleset": "wcag21aa",
+        "sites_in_results": 67
+      }
+    },
+    {
+      "ruleset": "wcag22aa",
+      "rules_evaluated": 1,
+      "success_criteria_covered": 1,
+      "sites_with_any_scan": 50,
+      "headline": {
+        "scope": "any page, any banner state",
+        "sites_scanned": 50,
+        "sites_with_violation": 21,
+        "pct_sites_with_violation": "42.0",
+        "ruleset": "wcag22aa",
+        "sites_in_results": 67
+      }
+    }
+  ],
+  "notes": [
+    "Results come from 8 scanner runs (re-runs): run-2026-11-28T11-24-11Z, run-2026-11-28T12-27-31Z, run-2026-11-28T12-23-49Z, run-2026-11-28T12-51-40Z, run-2026-11-28T13-11-07Z, run-2026-11-28T13-33-19Z, run-2026-11-28T13-36-28Z, run-2026-11-28T13-39-05Z"
+  ]
+}
