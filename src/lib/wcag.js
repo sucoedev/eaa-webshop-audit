@@ -97,20 +97,49 @@ export const SUCCESS_CRITERIA = {
   '4.1.3': ['Status Messages', 'AA', '2.1'],
 };
 
+// Which criteria count for each ruleset in the config: allowed levels and the
+// WCAG versions whose criteria are included.
+export const SCOPES = {
+  wcag21aa: { levels: ['A', 'AA'], versions: ['2.0', '2.1'] },
+  wcag22aa: { levels: ['A', 'AA'], versions: ['2.0', '2.1', '2.2'] },
+};
+
+/**
+ * True if the criterion falls inside the given scope (an entry of SCOPES, or
+ * its name). Unknown criteria are never in scope.
+ *   isInScope('2.1.1', 'wcag21aa') -> true
+ *   isInScope('2.1.3', 'wcag21aa') -> false (Level AAA)
+ *   isInScope('2.5.8', 'wcag21aa') -> false (introduced in WCAG 2.2)
+ */
+export function isInScope(sc, scope) {
+  const s = typeof scope === 'string' ? SCOPES[scope] : scope;
+  if (!s) throw new Error(`Unknown scope: ${scope}`);
+  const entry = SUCCESS_CRITERIA[sc];
+  if (!entry) return false;
+  const [, level, version] = entry;
+  return s.levels.includes(level) && s.versions.includes(version);
+}
+
 /**
  * Extract success-criterion numbers from an axe tag list.
  *   ['cat.color', 'wcag2aa', 'wcag143'] -> ['1.4.3']
  * The regex wants digits only after "wcag": one digit for the principle, one
  * for the guideline and one or two for the criterion. "wcag2aa"/"wcag21aa"
  * contain letters and therefore never match.
+ *
+ * Without `scope`, every criterion tag is returned (as before). With a scope
+ * (e.g. 'wcag21aa'), criteria outside it are dropped:
+ *   ['wcag2a', 'wcag211', 'wcag213'] -> ['2.1.1', '2.1.3']   (no scope)
+ *   ['wcag2a', 'wcag211', 'wcag213'] -> ['2.1.1']            (scope 'wcag21aa')
  */
-export function scFromTags(tags) {
+export function scFromTags(tags, scope) {
   const result = [];
   for (const tag of tags ?? []) {
     const m = /^wcag(\d)(\d)(\d{1,2})$/.exec(tag);
     if (m) result.push(`${m[1]}.${m[2]}.${m[3]}`);
   }
-  return [...new Set(result)].sort(compareSc);
+  const unique = [...new Set(result)].sort(compareSc);
+  return scope === undefined ? unique : unique.filter((sc) => isInScope(sc, scope));
 }
 
 /** Sort "1.4.10" after "1.4.3" (numeric per part, not alphabetical). */

@@ -14,7 +14,7 @@ shop_id,shop_name,page_states_scanned,has_violation,distinct_violated_sc_count,d
 13,omoda.nl,4,yes,5,1.1.1 1.3.1 1.4.3 2.4.4 4.1.2
 14,upfront.nl,4,yes,3,1.4.3 2.5.3 4.1.2
 15,deonlinedrogist.nl,4,yes,2,1.4.3 2.5.3
-16,zitmaxx.nl,4,yes,3,1.4.3 2.1.1 2.1.3
+16,zitmaxx.nl,4,yes,2,1.4.3 2.1.1
 17,hornbach.nl,0,,,
 18,bergfreunde.nl,4,yes,4,1.1.1 1.3.1 2.5.3 4.1.2
 19,action.com,4,yes,2,1.4.3 4.1.2
@@ -24,17 +24,17 @@ shop_id,shop_name,page_states_scanned,has_violation,distinct_violated_sc_count,d
 23,bazaarofmagic.eu,0,,,
 24,blakelyclothing.com,4,yes,5,1.1.1 1.4.3 2.4.4 2.5.3 4.1.2
 25,ah.nl,0,,,
-26,zeeman.com,4,yes,3,2.1.1 2.1.3 2.5.3
-27,greetz.nl,4,yes,4,1.4.1 2.1.1 2.1.3 2.5.3
+26,zeeman.com,4,yes,2,2.1.1 2.5.3
+27,greetz.nl,4,yes,3,1.4.1 2.1.1 2.5.3
 28,lasourisscooters.nl,0,,,
 29,costesfashion.com,4,yes,3,2.4.4 2.5.3 4.1.2
-30,ikea.com,4,yes,3,2.1.1 2.1.3 2.5.3
+30,ikea.com,4,yes,2,2.1.1 2.5.3
 31,notino.nl,0,,,
 32,kwik-fit.nl,4,yes,3,1.4.3 2.4.4 4.1.2
 33,sans.nl,2,yes,3,1.4.3 2.4.4 4.1.2
 34,kaufland.nl,0,,,
 35,hm.com,0,,,
-36,kaartje2go.nl,4,yes,7,1.4.1 1.4.3 2.1.1 2.1.3 2.4.4 2.5.3 4.1.2
+36,kaartje2go.nl,4,yes,6,1.4.1 1.4.3 2.1.1 2.4.4 2.5.3 4.1.2
 37,shoeby.nl,4,yes,5,1.3.1 1.4.3 1.4.4 2.4.4 4.1.2
 38,intratuin.nl,4,yes,6,1.1.1 1.3.1 1.4.3 1.4.4 2.4.4 4.1.2
 39,elektramat.nl,4,yes,4,1.1.1 1.3.1 1.4.3 2.5.3
@@ -56,8 +56,8 @@ shop_id,shop_name,page_states_scanned,has_violation,distinct_violated_sc_count,d
 55,a-meubel.nl,4,yes,2,1.4.3 4.1.2
 56,zalando.nl,0,,,
 57,joybuy.nl,4,yes,3,1.3.1 1.3.5 1.4.3
-58,volero.nl,4,yes,7,1.3.1 1.4.3 2.1.1 2.1.3 2.4.4 2.5.3 4.1.2
-59,bouwmaat.nl,4,yes,8,1.1.1 1.3.1 1.4.1 1.4.3 2.1.1 2.1.3 2.5.3 4.1.2
+58,volero.nl,4,yes,6,1.3.1 1.4.3 2.1.1 2.4.4 2.5.3 4.1.2
+59,bouwmaat.nl,4,yes,7,1.1.1 1.3.1 1.4.1 1.4.3 2.1.1 2.5.3 4.1.2
 60,adidas.nl,0,,,
 61,xenos.nl,4,yes,5,1.1.1 1.4.3 2.4.4 2.5.3 4.1.2
 62,rietveldlicht.nl,4,yes,4,1.1.1 1.4.3 2.4.4 4.1.2

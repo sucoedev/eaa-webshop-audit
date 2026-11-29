@@ -149,7 +149,7 @@ function analyzeRuleset(ruleset) {
         if (!rulesRun.has(rule.id)) {
           rulesRun.set(rule.id, {
             rule_id: rule.id, description: rule.description, help_url: rule.helpUrl,
-            success_criteria: scFromTags(rule.tags).join(' '), tags: (rule.tags ?? []).join(' '),
+            success_criteria: scFromTags(rule.tags, ruleset).join(' '), tags: (rule.tags ?? []).join(' '),
             page_states_violations: 0, page_states_incomplete: 0, page_states_passes: 0, page_states_inapplicable: 0,
           });
         }
@@ -166,7 +166,7 @@ function analyzeRuleset(ruleset) {
     const unmappedRules = [];
 
     for (const violation of results.violations) {
-      const scs = scFromTags(violation.tags);
+      const scs = scFromTags(violation.tags, ruleset);
       if (scs.length === 0) unmappedRules.push(violation.id);
       const nodeCount = violation.nodes.length;
       nodeTotal += nodeCount;
@@ -202,7 +202,7 @@ function analyzeRuleset(ruleset) {
       incompleteNodes += item.nodes.length;
       if (!incompleteStats.has(item.id)) {
         incompleteStats.set(item.id, {
-          rule_id: item.id, help: item.help, success_criteria: scFromTags(item.tags).join(' '),
+          rule_id: item.id, help: item.help, success_criteria: scFromTags(item.tags, ruleset).join(' '),
           page_states: 0, sites: new Set(), nodes: 0,
         });
       }

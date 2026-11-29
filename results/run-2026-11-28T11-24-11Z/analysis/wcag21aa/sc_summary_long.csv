@@ -39,10 +39,6 @@ success_criterion,name,level,wcag_version,axe_rules_testing_it,violated_by_rules
 2.1.1,Keyboard,A,2.0,frame-focusable-content scrollable-region-focusable server-side-image-map,scrollable-region-focusable,homepage,banner_closed,48,4,8.3,5
 2.1.1,Keyboard,A,2.0,frame-focusable-content scrollable-region-focusable server-side-image-map,scrollable-region-focusable,product,banner_open,50,6,12.0,6
 2.1.1,Keyboard,A,2.0,frame-focusable-content scrollable-region-focusable server-side-image-map,scrollable-region-focusable,product,banner_closed,49,5,10.2,5
-2.1.3,Keyboard (No Exception),AAA,2.0,scrollable-region-focusable,scrollable-region-focusable,homepage,banner_open,49,4,8.2,5
-2.1.3,Keyboard (No Exception),AAA,2.0,scrollable-region-focusable,scrollable-region-focusable,homepage,banner_closed,48,4,8.3,5
-2.1.3,Keyboard (No Exception),AAA,2.0,scrollable-region-focusable,scrollable-region-focusable,product,banner_open,50,6,12.0,6
-2.1.3,Keyboard (No Exception),AAA,2.0,scrollable-region-focusable,scrollable-region-focusable,product,banner_closed,49,5,10.2,5
 2.2.1,Timing Adjustable,A,2.0,meta-refresh,,homepage,banner_open,49,0,0.0,0
 2.2.1,Timing Adjustable,A,2.0,meta-refresh,,homepage,banner_closed,48,0,0.0,0
 2.2.1,Timing Adjustable,A,2.0,meta-refresh,,product,banner_open,50,0,0.0,0

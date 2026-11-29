@@ -1,6 +1,6 @@
 {
   "name": "eaa-webshop-audit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Automated WCAG 2.1 A/AA audit of Dutch webshops (homepage + product page, cookie banner open/closed) with Playwright and axe-core, plus analysis scripts.",
   "private": true,
   "type": "module",

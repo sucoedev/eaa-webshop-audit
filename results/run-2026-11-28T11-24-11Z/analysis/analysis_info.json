@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:40:12.683Z",
+  "generated_at": "2026-11-29T09:24:00.205Z",
   "run_folder": "/home/suzanne/Documents/Projects/GitHub/eaa-webshop-audit/results/run-2026-11-28T11-24-11Z",
   "sites_in_results": 67,
   "page_states_total": 268,
@@ -36,7 +36,7 @@
     {
       "ruleset": "wcag21aa",
       "rules_evaluated": 63,
-      "success_criteria_covered": 21,
+      "success_criteria_covered": 20,
       "sites_with_any_scan": 50,
       "headline": {
         "scope": "any page, any banner state",

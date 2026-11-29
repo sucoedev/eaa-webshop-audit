@@ -6,7 +6,7 @@ This repository contains the code and data for the student research paper *Below
 - The scanner's configurable settings are in [config.js](config.js). 
 - The classification of websites is described in [codebook.md](data/codebook.md).
 
-The final run used axe-core 4.14.1, Playwright 1.65.1 and Chromium 159, and ran on 2026-11-28; its results can be found in [`results/run-2026-11-28T11-24-11Z/`](./results/run-2026-11-28T11-24-11Z/). The repository version used for this run and the paper is preserved under the tag [`v1.0.0`](https://github.com/sucoedev/eaa-webshop-audit/tree/v1.0.0).
+The final run used axe-core 4.14.1, Playwright 1.65.1 and Chromium 159, and ran on 2026-11-28; its results can be found in [`results/run-2026-11-28T11-24-11Z/`](./results/run-2026-11-28T11-24-11Z/). The repository version used for this run and the paper is preserved under the tag [`v1.0.1`](https://github.com/sucoedev/eaa-webshop-audit/tree/v1.0.1).
 
 The screenshots and raw axe output were left out of this repository because of their size and because the screenshots show third-party content. 
 

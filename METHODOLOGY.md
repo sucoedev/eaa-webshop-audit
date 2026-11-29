@@ -197,11 +197,15 @@ the bot-protection, redirect and empty-page checks are repeated for the
    this reason, all screenshots were checked by eye (`review.html`), and the 
    number of pages per method and per button kind is listed in 
    `banner_handling.csv`.
-8. **Accept only.** All cookies are accepted on every shop, so the
-   `banner_closed` state is consistent between shops, but pages are not tested
-   the way they appear to visitors who reject cookies. Accepting usually loads
-   more third-party content (chat widgets, ads, embedded video) than rejecting
-   would.
+8. **Accept cookies.** The `banner_closed` state is reached by accepting all
+   cookies for every shop, so that this state is consistent between shops.
+   The downside is that pages are not tested the way they appear to visitors
+   who reject cookies, since accepting usually loads more third-party content
+   (chat widgets, ads, embedded video) than rejecting would. Only if no accept
+   button is recognised on the first layer of the banner does the script click
+   a reject button instead. In the final scan this fallback was not needed:
+   every banner was closed with an accept button or with the shop-specific
+   selector from the CSV.
 9. **Open versus closed is not only the banner.** Many consent dialogs lock
    scrolling, so lazy-loaded content may be missing in `banner_open` (see
    `scroll.scroll_locked` in the metadata). The closed state is also scanned
